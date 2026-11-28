@@ -1,6 +1,6 @@
 {
   "site": "home",
-  "fetched_at": "2026-11-21T23:06:39.213Z",
+  "fetched_at": "2026-11-28T23:38:15.964Z",
   "periods": {
     "day": {
       "entries": [
@@ -10,31 +10,31 @@
         },
         {
           "rank": 2,
-          "product_id": "RJ01736528"
-        },
-        {
-          "rank": 3,
-          "product_id": "RJ01763568"
-        },
-        {
-          "rank": 4,
           "product_id": "RJ01762093"
         },
         {
+          "rank": 3,
+          "product_id": "RJ01770755"
+        },
+        {
+          "rank": 4,
+          "product_id": "RJ01736528"
+        },
+        {
           "rank": 5,
-          "product_id": "RJ01753395"
+          "product_id": "RJ01763568"
         },
         {
           "rank": 6,
-          "product_id": "RJ01715122"
+          "product_id": "RJ01772866"
         },
         {
           "rank": 7,
-          "product_id": "RJ01741555"
+          "product_id": "RJ01777093"
         },
         {
           "rank": 8,
-          "product_id": "RJ01752865"
+          "product_id": "RJ01744559"
         },
         {
           "rank": 9,
@@ -42,91 +42,91 @@
         },
         {
           "rank": 10,
-          "product_id": "RJ01768349"
+          "product_id": "RJ01752865"
         },
         {
           "rank": 11,
-          "product_id": "RJ01744559"
+          "product_id": "RJ01765590"
         },
         {
           "rank": 12,
-          "product_id": "RJ01772866"
+          "product_id": "RJ01715122"
         },
         {
           "rank": 13,
-          "product_id": "RJ01732456"
+          "product_id": "RJ01753395"
         },
         {
           "rank": 14,
-          "product_id": "RJ01723044"
+          "product_id": "RJ01034407"
         },
         {
           "rank": 15,
-          "product_id": "RJ01678178"
+          "product_id": "RJ01777900"
         },
         {
           "rank": 16,
-          "product_id": "RJ01630014"
+          "product_id": "RJ01723044"
         },
         {
           "rank": 17,
-          "product_id": "RJ01761605"
+          "product_id": "RJ01768349"
         },
         {
           "rank": 18,
-          "product_id": "RJ01722318"
+          "product_id": "RJ01678178"
         },
         {
           "rank": 19,
-          "product_id": "RJ01761615"
+          "product_id": "RJ01741555"
         },
         {
           "rank": 20,
-          "product_id": "RJ01687946"
+          "product_id": "RJ01732183"
         },
         {
           "rank": 21,
-          "product_id": "RJ01672851"
-        },
-        {
-          "rank": 22,
-          "product_id": "RJ179146"
-        },
-        {
-          "rank": 23,
           "product_id": "RJ01765979"
         },
         {
+          "rank": 22,
+          "product_id": "RJ01778614"
+        },
+        {
+          "rank": 23,
+          "product_id": "RJ01744993"
+        },
+        {
           "rank": 24,
-          "product_id": "RJ01753008"
+          "product_id": "RJ01753778"
         },
         {
           "rank": 25,
-          "product_id": "RJ01753809"
+          "product_id": "RJ01722318"
         },
         {
           "rank": 26,
-          "product_id": "RJ01127138"
+          "product_id": "RJ01138831"
         },
         {
           "rank": 27,
-          "product_id": "RJ01771731"
+          "product_id": "RJ01732456"
         },
         {
           "rank": 28,
-          "product_id": "RJ01761329"
+          "product_id": "RJ01463781"
         },
         {
           "rank": 29,
-          "product_id": "RJ01528633"
+          "product_id": "RJ179146"
         },
         {
           "rank": 30,
-          "product_id": "RJ01604055"
+          "product_id": "RJ01750335"
         },
         {
           "rank": 31,
-          "product_id": "RJ01753778"
+          "product_id": "RJ01774454"
         }
       ]
     },
@@ -138,31 +138,31 @@
         },
         {
           "rank": 2,
-          "product_id": "RJ01736528"
-        },
-        {
-          "rank": 3,
-          "product_id": "RJ01763568"
-        },
-        {
-          "rank": 4,
           "product_id": "RJ01762093"
         },
         {
+          "rank": 3,
+          "product_id": "RJ01770755"
+        },
+        {
+          "rank": 4,
+          "product_id": "RJ01736528"
+        },
+        {
           "rank": 5,
-          "product_id": "RJ01753395"
+          "product_id": "RJ01763568"
         },
         {
           "rank": 6,
-          "product_id": "RJ01715122"
+          "product_id": "RJ01772866"
         },
         {
           "rank": 7,
-          "product_id": "RJ01741555"
+          "product_id": "RJ01777093"
         },
         {
           "rank": 8,
-          "product_id": "RJ01752865"
+          "product_id": "RJ01744559"
         },
         {
           "rank": 9,
@@ -170,91 +170,91 @@
         },
         {
           "rank": 10,
-          "product_id": "RJ01768349"
+          "product_id": "RJ01752865"
         },
         {
           "rank": 11,
-          "product_id": "RJ01744559"
+          "product_id": "RJ01765590"
         },
         {
           "rank": 12,
-          "product_id": "RJ01772866"
+          "product_id": "RJ01715122"
         },
         {
           "rank": 13,
-          "product_id": "RJ01732456"
+          "product_id": "RJ01753395"
         },
         {
           "rank": 14,
-          "product_id": "RJ01723044"
+          "product_id": "RJ01034407"
         },
         {
           "rank": 15,
-          "product_id": "RJ01678178"
+          "product_id": "RJ01777900"
         },
         {
           "rank": 16,
-          "product_id": "RJ01630014"
+          "product_id": "RJ01723044"
         },
         {
           "rank": 17,
-          "product_id": "RJ01761605"
+          "product_id": "RJ01768349"
         },
         {
           "rank": 18,
-          "product_id": "RJ01722318"
+          "product_id": "RJ01678178"
         },
         {
           "rank": 19,
-          "product_id": "RJ01761615"
+          "product_id": "RJ01741555"
         },
         {
           "rank": 20,
-          "product_id": "RJ01687946"
+          "product_id": "RJ01732183"
         },
         {
           "rank": 21,
-          "product_id": "RJ01672851"
-        },
-        {
-          "rank": 22,
-          "product_id": "RJ179146"
-        },
-        {
-          "rank": 23,
           "product_id": "RJ01765979"
         },
         {
+          "rank": 22,
+          "product_id": "RJ01778614"
+        },
+        {
+          "rank": 23,
+          "product_id": "RJ01744993"
+        },
+        {
           "rank": 24,
-          "product_id": "RJ01753008"
+          "product_id": "RJ01753778"
         },
         {
           "rank": 25,
-          "product_id": "RJ01753809"
+          "product_id": "RJ01722318"
         },
         {
           "rank": 26,
-          "product_id": "RJ01127138"
+          "product_id": "RJ01138831"
         },
         {
           "rank": 27,
-          "product_id": "RJ01771731"
+          "product_id": "RJ01732456"
         },
         {
           "rank": 28,
-          "product_id": "RJ01761329"
+          "product_id": "RJ01463781"
         },
         {
           "rank": 29,
-          "product_id": "RJ01528633"
+          "product_id": "RJ179146"
         },
         {
           "rank": 30,
-          "product_id": "RJ01604055"
+          "product_id": "RJ01750335"
         },
         {
           "rank": 31,
-          "product_id": "RJ01753778"
+          "product_id": "RJ01774454"
         }
       ]
     },
@@ -270,27 +270,27 @@
         },
         {
           "rank": 3,
-          "product_id": "RJ01687946"
-        },
-        {
-          "rank": 4,
           "product_id": "RJ01744559"
         },
         {
-          "rank": 5,
+          "rank": 4,
           "product_id": "RJ01753547"
         },
         {
+          "rank": 5,
+          "product_id": "RJ01736528"
+        },
+        {
           "rank": 6,
-          "product_id": "RJ01741555"
+          "product_id": "RJ01753778"
         },
         {
           "rank": 7,
-          "product_id": "RJ416750"
+          "product_id": "RJ01723044"
         },
         {
           "rank": 8,
-          "product_id": "RJ332920"
+          "product_id": "RJ01741555"
         },
         {
           "rank": 9,
@@ -298,91 +298,91 @@
         },
         {
           "rank": 10,
-          "product_id": "RJ01531623"
-        },
-        {
-          "rank": 11,
-          "product_id": "RJ01736528"
-        },
-        {
-          "rank": 12,
-          "product_id": "RJ01404735"
-        },
-        {
-          "rank": 13,
-          "product_id": "RJ315642"
-        },
-        {
-          "rank": 14,
-          "product_id": "RJ01753778"
-        },
-        {
-          "rank": 15,
-          "product_id": "RJ300607"
-        },
-        {
-          "rank": 16,
-          "product_id": "RJ01723044"
-        },
-        {
-          "rank": 17,
-          "product_id": "RJ310954"
-        },
-        {
-          "rank": 18,
-          "product_id": "RJ01515566"
-        },
-        {
-          "rank": 19,
-          "product_id": "RJ01734601"
-        },
-        {
-          "rank": 20,
           "product_id": "RJ01715122"
         },
         {
-          "rank": 21,
+          "rank": 11,
+          "product_id": "RJ01762093"
+        },
+        {
+          "rank": 12,
           "product_id": "RJ01753395"
         },
         {
-          "rank": 22,
-          "product_id": "RJ01731080"
+          "rank": 13,
+          "product_id": "RJ01687946"
         },
         {
-          "rank": 23,
-          "product_id": "RJ01136905"
+          "rank": 14,
+          "product_id": "RJ01763568"
         },
         {
-          "rank": 24,
-          "product_id": "RJ370398"
-        },
-        {
-          "rank": 25,
-          "product_id": "RJ01733280"
-        },
-        {
-          "rank": 26,
-          "product_id": "RJ01731456"
-        },
-        {
-          "rank": 27,
-          "product_id": "RJ01357133"
-        },
-        {
-          "rank": 28,
-          "product_id": "RJ01678871"
-        },
-        {
-          "rank": 29,
-          "product_id": "RJ01741323"
-        },
-        {
-          "rank": 30,
+          "rank": 15,
           "product_id": "RJ01744993"
         },
         {
-          "rank": 31,
+          "rank": 16,
           "product_id": "RJ01678178"
+        },
+        {
+          "rank": 17,
+          "product_id": "RJ01531623"
+        },
+        {
+          "rank": 18,
+          "product_id": "RJ01733280"
+        },
+        {
+          "rank": 19,
+          "product_id": "RJ01744641"
+        },
+        {
+          "rank": 20,
+          "product_id": "RJ01678871"
+        },
+        {
+          "rank": 21,
+          "product_id": "RJ01750335"
+        },
+        {
+          "rank": 22,
+          "product_id": "RJ01770755"
+        },
+        {
+          "rank": 23,
+          "product_id": "RJ416750"
+        },
+        {
+          "rank": 24,
+          "product_id": "RJ01613392"
+        },
+        {
+          "rank": 25,
+          "product_id": "RJ01761605"
+        },
+        {
+          "rank": 26,
+          "product_id": "RJ01750752"
+        },
+        {
+          "rank": 27,
+          "product_id": "RJ01772866"
+        },
+        {
+          "rank": 28,
+          "product_id": "RJ01731456"
+        },
+        {
+          "rank": 29,
+          "product_id": "RJ332920"
+        },
+        {
+          "rank": 30,
+          "product_id": "RJ01734601"
+        },
+        {
+          "rank": 31,
+          "product_id": "RJ01672851"
         }
       ]
     },
@@ -438,39 +438,39 @@
         },
         {
           "rank": 13,
-          "product_id": "RJ01673629"
+          "product_id": "RJ01760999"
         },
         {
           "rank": 14,
-          "product_id": "RJ01432103"
+          "product_id": "RJ01673629"
         },
         {
           "rank": 15,
-          "product_id": "RJ01562138"
+          "product_id": "RJ01432103"
         },
         {
           "rank": 16,
-          "product_id": "RJ01668889"
+          "product_id": "RJ01562138"
         },
         {
           "rank": 17,
-          "product_id": "RJ01505651"
+          "product_id": "RJ01668889"
         },
         {
           "rank": 18,
-          "product_id": "RJ01606788"
+          "product_id": "RJ01505651"
         },
         {
           "rank": 19,
-          "product_id": "RJ01567833"
+          "product_id": "RJ01606788"
         },
         {
           "rank": 20,
-          "product_id": "RJ01323001"
+          "product_id": "RJ01567833"
         },
         {
           "rank": 21,
-          "product_id": "RJ01760999"
+          "product_id": "RJ01323001"
         },
         {
           "rank": 22,
@@ -510,7 +510,7 @@
         },
         {
           "rank": 31,
-          "product_id": "RJ01551646"
+          "product_id": "RJ01704024"
         }
       ]
     },
@@ -522,31 +522,31 @@
         },
         {
           "rank": 2,
-          "product_id": "RJ01736528"
-        },
-        {
-          "rank": 3,
-          "product_id": "RJ01763568"
-        },
-        {
-          "rank": 4,
           "product_id": "RJ01762093"
         },
         {
+          "rank": 3,
+          "product_id": "RJ01770755"
+        },
+        {
+          "rank": 4,
+          "product_id": "RJ01736528"
+        },
+        {
           "rank": 5,
-          "product_id": "RJ01753395"
+          "product_id": "RJ01763568"
         },
         {
           "rank": 6,
-          "product_id": "RJ01715122"
+          "product_id": "RJ01772866"
         },
         {
           "rank": 7,
-          "product_id": "RJ01741555"
+          "product_id": "RJ01777093"
         },
         {
           "rank": 8,
-          "product_id": "RJ01752865"
+          "product_id": "RJ01744559"
         },
         {
           "rank": 9,
@@ -554,91 +554,91 @@
         },
         {
           "rank": 10,
-          "product_id": "RJ01768349"
+          "product_id": "RJ01752865"
         },
         {
           "rank": 11,
-          "product_id": "RJ01744559"
+          "product_id": "RJ01765590"
         },
         {
           "rank": 12,
-          "product_id": "RJ01772866"
+          "product_id": "RJ01715122"
         },
         {
           "rank": 13,
-          "product_id": "RJ01732456"
+          "product_id": "RJ01753395"
         },
         {
           "rank": 14,
-          "product_id": "RJ01723044"
+          "product_id": "RJ01034407"
         },
         {
           "rank": 15,
-          "product_id": "RJ01678178"
+          "product_id": "RJ01777900"
         },
         {
           "rank": 16,
-          "product_id": "RJ01630014"
+          "product_id": "RJ01723044"
         },
         {
           "rank": 17,
-          "product_id": "RJ01761605"
+          "product_id": "RJ01768349"
         },
         {
           "rank": 18,
-          "product_id": "RJ01722318"
+          "product_id": "RJ01678178"
         },
         {
           "rank": 19,
-          "product_id": "RJ01761615"
+          "product_id": "RJ01741555"
         },
         {
           "rank": 20,
-          "product_id": "RJ01687946"
+          "product_id": "RJ01732183"
         },
         {
           "rank": 21,
-          "product_id": "RJ01672851"
-        },
-        {
-          "rank": 22,
-          "product_id": "RJ179146"
-        },
-        {
-          "rank": 23,
           "product_id": "RJ01765979"
         },
         {
+          "rank": 22,
+          "product_id": "RJ01778614"
+        },
+        {
+          "rank": 23,
+          "product_id": "RJ01744993"
+        },
+        {
           "rank": 24,
-          "product_id": "RJ01753008"
+          "product_id": "RJ01753778"
         },
         {
           "rank": 25,
-          "product_id": "RJ01753809"
+          "product_id": "RJ01722318"
         },
         {
           "rank": 26,
-          "product_id": "RJ01127138"
+          "product_id": "RJ01138831"
         },
         {
           "rank": 27,
-          "product_id": "RJ01771731"
+          "product_id": "RJ01732456"
         },
         {
           "rank": 28,
-          "product_id": "RJ01761329"
+          "product_id": "RJ01463781"
         },
         {
           "rank": 29,
-          "product_id": "RJ01528633"
+          "product_id": "RJ179146"
         },
         {
           "rank": 30,
-          "product_id": "RJ01604055"
+          "product_id": "RJ01750335"
         },
         {
           "rank": 31,
-          "product_id": "RJ01753778"
+          "product_id": "RJ01774454"
         }
       ]
     }
