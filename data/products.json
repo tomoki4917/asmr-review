@@ -866,14 +866,14 @@
   {
     "id": "RJ01636129",
     "url": "https://www.dlsite.com/home/work/=/product_id/RJ01636129.html",
-    "current_price": 1584,
-    "original_price": 1980,
-    "discount_rate": 20,
-    "on_sale": true,
-    "sale_limit": "2026年06月05日 23:59",
-    "sale_end_iso": "2026-06-05T23:59:00.000Z",
+    "current_price": 0,
+    "original_price": 0,
+    "discount_rate": 0,
+    "on_sale": false,
+    "sale_limit": "",
+    "sale_end_iso": "",
     "release_date_iso": "2026-06-04T15:00:00.000Z",
-    "fetched_at": "2026-12-20T19:10:33.542Z"
+    "fetched_at": "2026-12-21T12:40:29.388Z"
   },
   {
     "id": "RJ01583243",
